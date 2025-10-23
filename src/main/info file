@@ -1,0 +1,12 @@
+HTTP
+1. Request and 2.Response
+
+Reques have
+get -- do get to read to send data which is small --also it is visible meaning unsecure
+post -- to create and senmd data which is large data --secured data transfer
+ put
+ delet
+
+
+
+ we can retreive data from do get and dopost method servelet
